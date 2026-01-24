@@ -1,6 +1,6 @@
 # Welcome to My Profile!
 
-Hello! I'm Moises Cazé, an 18-year-old enthusiast with a deep passion for the world of computing.
+Hello! I'm Moises Cazé, an enthusiast with a deep passion for the world of computing.
 
 ## Skills
 
