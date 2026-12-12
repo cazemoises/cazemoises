@@ -11,8 +11,6 @@ Construo plataformas web e ferramentas de desenvolvimento. Meus projetos passam 
 | [Ascend](https://github.com/cazemoises/ascend) | Plataforma de ensino de programação com API, executor de submissões, laboratórios HTTP e testes de integração. |
 | [Orchestrator](https://github.com/cazemoises/orchestrator) | Automação em Go com checkpoints em disco, retomada após interrupções e verificação local antes de publicar mudanças. |
 | [E-commerce](https://github.com/cazemoises/ecommerce) | Aplicação full-stack com Go, React, PostgreSQL, Redis e MinIO. |
-| [Library API](https://github.com/cazemoises/library-CRUD) | CRUD de livros em ASP.NET Core com SQL explícito, PostgreSQL e Swagger. |
-| [Plataforma TCC](https://github.com/cazemoises/plataforma-TCC) | Serviço ASP.NET Core com portas de domínio, repositório PostgreSQL e unidade de trabalho. |
 
 ## Formação e projetos acadêmicos
 
